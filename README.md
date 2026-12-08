@@ -9,7 +9,7 @@ labeled.
 
 Please cite the following article when using the data set:
 
-> C. Dalitz, O., S. Goebbels, M. Shamsadini Motlagh, G. Gerzabek:
+> C. Dalitz, O. Waedt, S. Goebbels, M. Shamsadini Motlagh, G. Gerzabek:
 > "Power Line Detection in Point Clouds with Point-SAM and RANSAC."
 > accepted for The International Conference on Computer Vision Theory
 > and Applications (VISAPP) (2027)
@@ -46,12 +46,12 @@ value for *UserData* minus 30.
 This file contains metadata for the pylons in the corresponding LiDAR scene.
 
 | Column | Description |
-| --- | --- |
-| Mast | Pylon ID |
-| X, Y | Center position of the pylon |
-| Z_Bot | Height of the lowest cross-arm level |
-| Z_Top | Height of the highest cross-arm level |
-| Width | Horizontal arm width |
+| ------ | ----------- |
+| Mast   | Pylon ID    |
+| X, Y   | Center position of the pylon |
+| Z_Bot  | Height of the lowest cross-arm level |
+| Z_Top  | Height of the highest cross-arm level |
+| Width  | Horizontal arm width |
 | EdgePoint1/2 (X/Y/Z) | The two outer corner points of the pylon structure. |
 
 ### Coordinate shift `shift.csv`
@@ -59,8 +59,8 @@ This file contains metadata for the pylons in the corresponding LiDAR scene.
 The LiDAR scenes use a global shift to minimize the impact of floating point
 inaccuracies due to large coordinate magnitudes.
 
-| Column | Meaning |
-| --- | --- |
+| Column  | Meaning        |
+| ------  | -------        |
 | shift_x | X-axis offset |
 | shift_y | Y-axis offset |
 | shift_z | Z-axis offset |
@@ -72,10 +72,10 @@ The coordinates of these points are given in this file. When there are
 no duplicates, the file only contains the header line.
 
 | Column | Meaning |
-| --- | --- |
-| x | x coordinate of duplicate |
-| y | y coordinate of duplicate |
-| z | z coordinate of duplicate |
+| ------ | ------- |
+| x      | x coordinate of duplicate |
+| y      | y coordinate of duplicate |
+| z      | z coordinate of duplicate |
 
 
 Usage examples
@@ -157,7 +157,7 @@ selecting specific scenes from this this data set.
 Permission is granted to copy, use, and modify the data set, provided
 a reference to the following publication is given:
 
-> C. Dalitz, O., S. Goebbels, M. Shamsadini Motlagh, G. Gerzabek:
+> C. Dalitz, O. Waedt, S. Goebbels, M. Shamsadini Motlagh, G. Gerzabek:
 > "Power Line Detection in Point Clouds with Point-SAM and RANSAC."
 > accepted for The International Conference on Computer Vision Theory
 > and Applications (VISAPP) (2027)
